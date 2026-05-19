@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Ummu Habeeba Fathima</title>
+  <meta name="theme-color" content="#211727">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,650..850&family=Inter:wght@500;650;750;850;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="skyCanvas" aria-hidden="true"></canvas>
+
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="love-mark" aria-label="HD">HD</div>
+        <div>
+          <p class="eyebrow">Dharma's starline</p>
+          <h1>Ummu Habeeba Fathima</h1>
+        </div>
+      </div>
+    </header>
+
+    <main class="love-grid">
+      <section class="hero-panel panel" aria-labelledby="dailyTitle">
+        <div>
+          <p class="section-kicker" id="dayCounter">For today</p>
+          <h2 id="dailyTitle">Writing for you</h2>
+          <p class="daily-message" id="dailyMessage"></p>
+          <div class="love-signals" aria-label="Words from Dharma">
+            <span>Same sky</span>
+            <span>Soft heart</span>
+            <span>Amma glow</span>
+          </div>
+        </div>
+
+        <blockquote class="daily-quote" id="dailyQuote"></blockquote>
+
+        <div class="hero-actions">
+          <button class="primary-button" id="openLetter" type="button">Open today's letter</button>
+          <button class="icon-button" id="starButton" type="button" aria-label="Send a star" title="Send a star">&#10022;</button>
+          <p class="daily-refresh-note">Come daily, my girl; refresh once when a new day starts.</p>
+        </div>
+      </section>
+
+      <section class="panel keep-panel" aria-labelledby="keepTitle">
+        <p class="section-kicker">Keep today</p>
+        <h2 id="keepTitle">Heart, Strength, Care</h2>
+        <div class="keep-list" aria-label="Fresh words for today">
+          <div class="keep-row">
+            <span>Love</span>
+            <p id="loveQuoteText"></p>
+          </div>
+          <div class="keep-row">
+            <span>Strength</span>
+            <p id="motivationText"></p>
+          </div>
+          <div class="keep-row">
+            <span>Care</span>
+            <p id="healthTipText"></p>
+          </div>
+        </div>
+        <button class="secondary-button" id="keepButton" type="button">Hold this close</button>
+      </section>
+
+      <section class="panel comfort-panel" aria-labelledby="comfortTitle">
+        <p class="section-kicker">For low days</p>
+        <h2 id="comfortTitle">I Am There</h2>
+        <div class="mood-row" role="group" aria-label="Choose a feeling">
+          <button type="button" data-mood="tired">Tired</button>
+          <button type="button" data-mood="low">Low</button>
+          <button type="button" data-mood="missing">Missing</button>
+          <button type="button" data-mood="smiling">Smiling</button>
+        </div>
+        <div class="line-toolbar">
+          <button class="secondary-button comfort-action" id="comfortButton" type="button">Stay with me</button>
+        </div>
+        <p class="comfort-text" id="comfortText"></p>
+      </section>
+
+      <section class="panel memory-panel" aria-labelledby="memoryTitle">
+        <p class="section-kicker">Private words</p>
+        <h2 id="memoryTitle">Only Us</h2>
+        <div class="memory-strip" role="group" aria-label="Shared words">
+          <button type="button" data-memory="love">Luv U</button>
+          <button type="button" data-memory="hd">HD</button>
+          <button type="button" data-memory="star">Star</button>
+          <button type="button" data-memory="there">There</button>
+          <button type="button" data-memory="amma">Amma</button>
+          <button type="button" data-memory="body">Paakanum</button>
+          <button type="button" data-memory="dharma">Nee Dharma</button>
+        </div>
+        <p class="memory-output" id="memoryOutput"></p>
+      </section>
+
+      <section class="panel only-panel" aria-labelledby="onlyTitle">
+        <p class="section-kicker">All of this</p>
+        <h2 id="onlyTitle">You Only</h2>
+        <p class="only-text" id="onlyText"></p>
+        <button class="secondary-button" id="onlyButton" type="button">My girl</button>
+      </section>
+
+      <section class="panel distance-panel" aria-labelledby="distanceTitle">
+        <p class="section-kicker">Far places, close hearts</p>
+        <h2 id="distanceTitle">Tonight's Star</h2>
+        <div class="starline" aria-hidden="true">
+          <span class="star-point"><strong>H</strong></span>
+          <span class="star-beam"></span>
+          <span class="star-center">&#10022;</span>
+          <span class="star-beam"></span>
+          <span class="star-point"><strong>D</strong></span>
+        </div>
+        <p class="distance-text" id="distanceText"></p>
+        <button class="secondary-button distance-button" id="distanceButton" type="button">Send a star</button>
+      </section>
+
+      <section class="more-section" aria-labelledby="moreTitle">
+        <div class="more-heading">
+          <p class="section-kicker">More from me</p>
+          <h2 id="moreTitle">When You Need More</h2>
+        </div>
+
+        <div class="more-grid">
+          <section class="panel logic-panel" aria-labelledby="logicTitle">
+            <p class="section-kicker">29.6.2000 + 30.7.2001</p>
+            <h2 id="logicTitle">Our +1 Logic</h2>
+            <div class="logic-grid" aria-label="Birthday difference logic">
+              <div><strong>29</strong><span>her day</span></div>
+              <div><strong>30</strong><span>my day</span></div>
+              <div><strong>6</strong><span>her month</span></div>
+              <div><strong>7</strong><span>my month</span></div>
+              <div><strong>2000</strong><span>her year</span></div>
+              <div><strong>2001</strong><span>my year</span></div>
+            </div>
+            <p class="soft-copy">Always one step behind you, choosing you, protecting your smile, and calling it my favorite logic.</p>
+          </section>
+
+          <section class="panel promise-panel" aria-labelledby="promiseTitle">
+            <p class="section-kicker">From Dharma</p>
+            <h2 id="promiseTitle">I Promise You</h2>
+            <p class="promise-text" id="promiseText"></p>
+            <button class="secondary-button" id="promiseButton" type="button">I mean this</button>
+          </section>
+
+          <section class="panel confirmation-panel" aria-labelledby="confirmationTitle">
+            <p class="section-kicker">When doubt comes</p>
+            <h2 id="confirmationTitle">My Sure Truth</h2>
+            <p class="confirmation-text" id="confirmationText"></p>
+            <button class="secondary-button" id="confirmationButton" type="button">Tell my heart</button>
+          </section>
+
+          <section class="panel amma-panel" aria-labelledby="ammaTitle">
+            <p class="section-kicker">Pregnant Amma</p>
+            <h2 id="ammaTitle">My Brave Amma</h2>
+            <div class="care-pills" aria-label="Amma feelings">
+              <span>Baby</span>
+              <span>Strength</span>
+              <span>Softness</span>
+              <span>Glow</span>
+            </div>
+            <p class="care-text" id="ammaText"></p>
+            <div class="pulse-line" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <button class="secondary-button" id="ammaButton" type="button">Hold us close</button>
+          </section>
+
+          <section class="panel body-panel" aria-labelledby="bodyTitle">
+            <p class="section-kicker">As my wife</p>
+            <h2 id="bodyTitle">Unnai Paakanum</h2>
+            <div class="care-pills" aria-label="Paakanum feelings">
+              <span>Wife</span>
+              <span>Body</span>
+              <span>Touch</span>
+              <span>Mine</span>
+            </div>
+            <p class="care-text" id="bodyText"></p>
+            <button class="secondary-button" id="bodyButton" type="button">Come closer</button>
+          </section>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer-note">
+      <span>Dharma 30.7.2001</span>
+      <span>one promise</span>
+      <span>Habeeba 29.6.2000</span>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop" id="letterModal" hidden>
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="letterModalTitle">
+      <button class="close-button" id="closeLetter" type="button" aria-label="Close letter">&times;</button>
+      <p class="section-kicker" id="letterDate"></p>
+      <h2 id="letterModalTitle"></h2>
+      <p id="letterBody"></p>
+      <p class="letter-signature">- Dharma</p>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
